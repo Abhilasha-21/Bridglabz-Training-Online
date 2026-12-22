@@ -1,5 +1,5 @@
 
-public class Pract1 {
+public class Pract1_Electricity {
     public static void main(String[] args) {
 
         int[] units = {180, 220, 195, 310, 275, 200};
