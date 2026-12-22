@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Pract4 {
+public class Pract4_FrequencyTally {
     public static void main(String[] args) {
 
         int[] tags = {3, 1, 3, 2, 1, 3, 4};

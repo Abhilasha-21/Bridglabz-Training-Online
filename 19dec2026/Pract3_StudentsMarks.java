@@ -1,4 +1,4 @@
-public class Pract3 {
+public class Pract3_StudentsMarks {
     public static void main(String[] args) {
 
         int[][] marks = {
